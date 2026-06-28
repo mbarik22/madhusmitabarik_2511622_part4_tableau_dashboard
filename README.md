@@ -61,10 +61,6 @@ See `outputs/business_insights.md` for full explanations. Summary:
 6. Discount vs. Profit View — discount/profit scatter plot
 7. Return Analysis View — segment × category highlight table
 
-## How to Open
-1. Open `tableau/executive_dashboard.twbx` in Tableau Desktop or Tableau Public/Reader.
-2. The packaged workbook includes the data extract, so no separate data connection is required.
-3. Navigate to the "Executive Dashboard" tab to view the full dashboard; individual sheets are available as separate tabs.
 
 ## Repository Structure
 ```
